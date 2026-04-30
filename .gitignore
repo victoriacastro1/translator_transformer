@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+.vscode/
+
+data/
+checkpoints/
+
+*.log
+.streamlit/secrets.toml

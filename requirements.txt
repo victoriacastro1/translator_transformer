@@ -1,0 +1,7 @@
+torch>=2.0.0
+datasets>=2.14.0
+tqdm>=4.66.0
+sentencepiece>=0.2.0
+sacrebleu>=2.6.0
+rouge-score>=0.1.2
+streamlit>=1.36.0
